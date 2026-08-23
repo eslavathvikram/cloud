@@ -418,6 +418,14 @@ footer p {
     color: var(--text-muted);
 }
 
+footer .status-verified {
+    font-size: 0.85rem;
+    color: var(--accent);
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+    text-shadow: 0 0 10px var(--accent-glow);
+}
+
 footer a {
     color: var(--accent);
     text-decoration: none;
