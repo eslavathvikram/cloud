@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Environment Monitor</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-decorations">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="logo-icon">☁️</span>
+                <span class="logo-text">CloudHub</span>
+            </div>
+            <div class="env-badge" id="env-badge">
+                <span class="pulse-dot"></span>
+                <span id="env-badge-text">Detecting...</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero-section">
+                <h1>Active Environment:<br><span class="highlight-text" id="env-title">Detecting Environment...</span></h1>
+                <p class="subtitle">A secure, multi-stage development and production deployment workflow hosted on Vercel.</p>
+            </section>
+
+            <section class="dashboard-grid">
+                <!-- Environment Info Card -->
+                <div class="glass-card env-info-card">
+                    <div class="card-header">
+                        <h3>Environment Details</h3>
+                        <span class="card-icon">⚙️</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="info-row">
+                            <span class="info-label">Domain:</span>
+                            <span class="info-value" id="info-domain">Loading...</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Branch Source:</span>
+                            <span class="info-value badge" id="info-branch">Loading...</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Status:</span>
+                            <span class="info-value status-active" id="info-status">Online</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Git Workflow Card -->
+                <div class="glass-card workflow-card">
+                    <div class="card-header">
+                        <h3>Workflow Pipeline</h3>
+                        <span class="card-icon">🌿</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="pipeline-flow">
+                            <div class="pipeline-step" id="step-dev">
+                                <span class="step-badge dev-color">dev</span>
+                                <span class="step-desc">Development</span>
+                            </div>
+                            <div class="pipeline-arrow">➔</div>
+                            <div class="pipeline-step" id="step-test">
+                                <span class="step-badge test-color">test</span>
+                                <span class="step-desc">Testing & QA</span>
+                            </div>
+                            <div class="pipeline-arrow">➔</div>
+                            <div class="pipeline-step" id="step-main">
+                                <span class="step-badge main-color">main</span>
+                                <span class="step-desc">Production</span>
+                            </div>
+                        </div>
+                        <p class="workflow-note">Changes flow automatically from dev ➔ test ➔ main.</p>
+                    </div>
+                </div>
+
+                <!-- Server Metrics Card -->
+                <div class="glass-card metrics-card">
+                    <div class="card-header">
+                        <h3>Deployment Health</h3>
+                        <span class="card-icon">⚡</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="metric-group">
+                            <div class="metric-item">
+                                <span class="metric-label">Latency</span>
+                                <span class="metric-val" id="metric-latency">14ms</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Uptime</span>
+                                <span class="metric-val">99.99%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">SSL Lock</span>
+                                <span class="metric-val text-secure">Secure</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>GitHub Repository: <a href="https://github.com/eslavathvikram/cloud" target="_blank" rel="noopener noreferrer">eslavathvikram/cloud</a></p>
+            <p>&copy; 2026 GroundHub Multi-Environment Pipeline</p>
+        </footer>
+    </div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
